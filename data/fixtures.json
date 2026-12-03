@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-02T08:34:21",
+  "updated": "2026-12-03T10:35:35",
   "fixtures": [
-    {
-      "date": "Wed 02 Dec 2026",
-      "time": "19:30",
-      "competition": "Premier League",
-      "venue": "Stamford Bridge",
-      "isHome": true,
-      "home": {
-        "name": "Chelsea",
-        "crest": "https://img.chelseafc.com/image/upload/v1782984029/Site%20Chelsea%20Badges/Chelsea_club_badge_crest_logo_2026_design.png"
-      },
-      "away": {
-        "name": "Crystal Palace",
-        "crest": "https://clublogos.stadion.io/assets/ClubLogos/Football/642.png"
-      }
-    },
     {
       "date": "Sat 05 Dec 2026",
       "time": "12:30",
