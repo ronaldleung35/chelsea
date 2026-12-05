@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-05T12:57:43",
+  "updated": "2026-12-05T21:04:06",
   "fixtures": [
-    {
-      "date": "Sat 05 Dec 2026",
-      "time": "12:30",
-      "competition": "Premier League",
-      "venue": "Stamford Bridge",
-      "isHome": true,
-      "home": {
-        "name": "Chelsea",
-        "crest": "https://img.chelseafc.com/image/upload/v1782984029/Site%20Chelsea%20Badges/Chelsea_club_badge_crest_logo_2026_design.png"
-      },
-      "away": {
-        "name": "Liverpool",
-        "crest": "https://img.chelseafc.com/image/upload/f_auto,w_300,q_90/logos/team-logos/liverpool_logo"
-      }
-    },
     {
       "date": "Sat 12 Dec 2026",
       "time": "17:30",
