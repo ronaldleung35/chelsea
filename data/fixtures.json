@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:19:34",
+  "updated": "2026-12-08T07:45:28",
   "fixtures": [
     {
       "date": "Sat 12 Dec 2026",
@@ -89,6 +89,21 @@
       "away": {
         "name": "Chelsea",
         "crest": "https://img.chelseafc.com/image/upload/v1782984029/Site%20Chelsea%20Badges/Chelsea_club_badge_crest_logo_2026_design.png"
+      }
+    },
+    {
+      "date": "Sat 09 Jan 2027",
+      "time": "15:00",
+      "competition": "FA Cup",
+      "venue": "Stamford Bridge",
+      "isHome": true,
+      "home": {
+        "name": "Chelsea",
+        "crest": "https://img.chelseafc.com/image/upload/v1782984029/Site%20Chelsea%20Badges/Chelsea_club_badge_crest_logo_2026_design.png"
+      },
+      "away": {
+        "name": "Manchester United",
+        "crest": "https://clublogos.stadion.io/assets/ClubLogos/Football/English/680.png"
       }
     },
     {
