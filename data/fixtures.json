@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-12T07:49:20",
+  "updated": "2026-12-12T23:24:29",
   "fixtures": [
-    {
-      "date": "Sat 12 Dec 2026",
-      "time": "17:30",
-      "competition": "Premier League",
-      "venue": "Etihad Stadium",
-      "isHome": false,
-      "home": {
-        "name": "Manchester City",
-        "crest": "https://img.chelseafc.com/image/upload/f_auto,w_300,q_90/logos/team-logos/club_logo_mancity"
-      },
-      "away": {
-        "name": "Chelsea",
-        "crest": "https://img.chelseafc.com/image/upload/v1782984029/Site%20Chelsea%20Badges/Chelsea_club_badge_crest_logo_2026_design.png"
-      }
-    },
     {
       "date": "Mon 21 Dec 2026",
       "time": "20:00",
