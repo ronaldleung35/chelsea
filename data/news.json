@@ -1,9 +1,22 @@
 {
-  "updated": "2026-12-20T21:06:26",
+  "updated": "2026-12-21T00:21:23",
   "count": 50,
   "gallery_count": 3,
   "translated_count": 50,
   "news": [
+    {
+      "title": "Alonso provides update on Reece James, Jamie Gittens and Jorrel Hato",
+      "title_zh": "阿隆索提供了里斯·詹姆斯、杰米·吉滕斯和乔雷尔·哈托的最新消息",
+      "type": "Article",
+      "category": "Men's Team",
+      "url": "https://www.chelseafc.com/en/news/article/alonso-provides-update-on-reece-james-jamie-gittens-and-jorrel-hato",
+      "thumbnail": "http://img.chelseafc.com/image/upload/v1797790187/editorial/news/2026/12/20/reece-james-training-dec-26.jpg",
+      "is_gallery": false,
+      "body_en": "Xabi Alonso has provided an update on the fitness of Reece James, Jamie Gittens and Jorrel Hato ahead of Chelsea&#x27;s Premier League meeting with Aston Villa. The Blues trio have been absent in recent months because of injury. Gittens did return to the matchday squad for our most recent home game, the win against Liverpool, but suffered another setback in training. Alonso suggested the attacker could be available once again when Villa come to the Bridge. 'Maybe Jamie, we need to wait,' said the manager. 'We need to wait to see how he felt this weekend.' James and Hato, meanwhile, are expected to remain sidelined for a little longer. 'Jorrel and Reece are more [likely to be back for] the Christmas period or after the Christmas period.' There was a positive sight at Cobham on Friday, meanwhile, as Reece trained alongside his sister Lauren for the first time since they were children. The Chelsea captain and the Chelsea Women forward shared a rare family training session as both continue working towards their respective returns from injury.",
+      "body_zh": "在切尔西对阵阿斯顿维拉的英超联赛之前，哈维·阿隆索提供了里斯·詹姆斯、杰米·吉滕斯和乔雷尔·哈托的最新健康状况。蓝军三人组最近几个月因伤缺席。吉滕斯确实回到了比赛日阵容，参加了我们最近一场主场比赛，即战胜利物浦的比赛，但在训练中再次遭遇挫折。阿隆索表示，当维拉来到蓝桥时，这名攻击手可能会再次上场。 “也许杰米，我们需要等待，”经理说。 “我们需要等着看他这个周末的感受。”与此同时，詹姆斯和哈托预计将缺席一段时间。 “乔雷尔和里斯更有可能在圣诞节期间或圣诞节之后回来。”与此同时，周五在科巴姆出现了积极的景象，里斯自孩提时代以来第一次与他的妹妹劳伦一起训练。切尔西队长和切尔西女前锋分享了一次罕见的家庭训练课程，两人都在继续努力从伤病中恢复过来。",
+      "images": [],
+      "video_id": null
+    },
     {
       "title": "Chelsea’s best moments against Aston Villa at Stamford Bridge",
       "title_zh": "切尔西在斯坦福桥对阵阿斯顿维拉的最佳时刻",
@@ -472,6 +485,7 @@
         "http://img.chelseafc.com/image/upload/v1797615323/editorial/news/2026/12/18/HAT28472_g8tiUjP8.jpg",
         "http://img.chelseafc.com/image/upload/v1797615324/editorial/news/2026/12/18/HAT16677_bN8FLpP4.jpg",
         "http://img.chelseafc.com/image/upload/v1786965004/editorial/news/2026/08/17/Remove_Bottom-Left_Screen_Sliver_Twitter_Post_2.png",
+        "http://img.chelseafc.com/image/upload/v1797790187/editorial/news/2026/12/20/reece-james-training-dec-26.jpg",
         "http://img.chelseafc.com/image/upload/v1766401804/editorial/news/2025/12/22/chelsea-8-villa-0-scoreboard.jpg",
         "http://img.chelseafc.com/image/upload/v1797506000/editorial/news/2026/12/17/GettyImages-2308378474.jpg",
         "http://img.chelseafc.com/image/upload/v1797765852/editorial/news/2026/12/20/lampard-nou-camp-barcelona-goal-2006.jpg",
@@ -480,8 +494,7 @@
         "http://img.chelseafc.com/image/upload/v1797504928/editorial/news/2026/12/17/GettyImages-2301808309.jpg",
         "http://img.chelseafc.com/image/upload/v1797533050/editorial/news/2026/12/17/DAZ_9476.jpg",
         "http://img.chelseafc.com/image/upload/v1797599574/editorial/news/2026/12/19/DAR_4102_1.jpg",
-        "http://img.chelseafc.com/image/upload/v1797610194/GettyImages-2309805420_1_wyju7q.jpg",
-        "http://img.chelseafc.com/image/upload/v1797604452/editorial/news/2026/12/18/Welbeck_DAR_5400_2.jpg"
+        "http://img.chelseafc.com/image/upload/v1797610194/GettyImages-2309805420_1_wyju7q.jpg"
       ],
       "video_id": null,
       "images_local": [
@@ -499,6 +512,7 @@
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797615323/editorial/news/2026/12/18/HAT28472_g8tiUjP8.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797615324/editorial/news/2026/12/18/HAT16677_bN8FLpP4.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1786965004/editorial/news/2026/08/17/Remove_Bottom-Left_Screen_Sliver_Twitter_Post_2.png",
+        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797790187/editorial/news/2026/12/20/reece-james-training-dec-26.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1766401804/editorial/news/2025/12/22/chelsea-8-villa-0-scoreboard.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797506000/editorial/news/2026/12/17/GettyImages-2308378474.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797765852/editorial/news/2026/12/20/lampard-nou-camp-barcelona-goal-2006.jpg",
@@ -507,8 +521,7 @@
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797504928/editorial/news/2026/12/17/GettyImages-2301808309.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797533050/editorial/news/2026/12/17/DAZ_9476.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797599574/editorial/news/2026/12/19/DAR_4102_1.jpg",
-        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797610194/GettyImages-2309805420_1_wyju7q.jpg",
-        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797604452/editorial/news/2026/12/18/Welbeck_DAR_5400_2.jpg"
+        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797610194/GettyImages-2309805420_1_wyju7q.jpg"
       ]
     },
     {
@@ -611,6 +624,7 @@
         "http://img.chelseafc.com/image/upload/v1797604437/editorial/news/2026/12/18/Estevao_DAZ_0739.jpg",
         "http://img.chelseafc.com/image/upload/v1797604436/editorial/news/2026/12/18/DAZ_0971.jpg",
         "http://img.chelseafc.com/image/upload/v1786965004/editorial/news/2026/08/17/Remove_Bottom-Left_Screen_Sliver_Twitter_Post_2.png",
+        "http://img.chelseafc.com/image/upload/v1797790187/editorial/news/2026/12/20/reece-james-training-dec-26.jpg",
         "http://img.chelseafc.com/image/upload/v1766401804/editorial/news/2025/12/22/chelsea-8-villa-0-scoreboard.jpg",
         "http://img.chelseafc.com/image/upload/v1797506000/editorial/news/2026/12/17/GettyImages-2308378474.jpg",
         "http://img.chelseafc.com/image/upload/v1797765852/editorial/news/2026/12/20/lampard-nou-camp-barcelona-goal-2006.jpg",
@@ -619,8 +633,7 @@
         "http://img.chelseafc.com/image/upload/v1797504928/editorial/news/2026/12/17/GettyImages-2301808309.jpg",
         "http://img.chelseafc.com/image/upload/v1797533050/editorial/news/2026/12/17/DAZ_9476.jpg",
         "http://img.chelseafc.com/image/upload/v1797599574/editorial/news/2026/12/19/DAR_4102_1.jpg",
-        "http://img.chelseafc.com/image/upload/v1797615326/editorial/news/2026/12/18/HAT29886_EMonsbcM_16x9.jpg",
-        "http://img.chelseafc.com/image/upload/v1797610194/GettyImages-2309805420_1_wyju7q.jpg"
+        "http://img.chelseafc.com/image/upload/v1797615326/editorial/news/2026/12/18/HAT29886_EMonsbcM_16x9.jpg"
       ],
       "video_id": null,
       "images_local": [
@@ -648,6 +661,7 @@
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797604437/editorial/news/2026/12/18/Estevao_DAZ_0739.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797604436/editorial/news/2026/12/18/DAZ_0971.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1786965004/editorial/news/2026/08/17/Remove_Bottom-Left_Screen_Sliver_Twitter_Post_2.png",
+        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797790187/editorial/news/2026/12/20/reece-james-training-dec-26.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1766401804/editorial/news/2025/12/22/chelsea-8-villa-0-scoreboard.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797506000/editorial/news/2026/12/17/GettyImages-2308378474.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797765852/editorial/news/2026/12/20/lampard-nou-camp-barcelona-goal-2006.jpg",
@@ -656,8 +670,7 @@
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797504928/editorial/news/2026/12/17/GettyImages-2301808309.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797533050/editorial/news/2026/12/17/DAZ_9476.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797599574/editorial/news/2026/12/19/DAR_4102_1.jpg",
-        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797615326/editorial/news/2026/12/18/HAT29886_EMonsbcM_16x9.jpg",
-        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797610194/GettyImages-2309805420_1_wyju7q.jpg"
+        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797615326/editorial/news/2026/12/18/HAT29886_EMonsbcM_16x9.jpg"
       ]
     },
     {
@@ -841,19 +854,6 @@
       "body_zh": "球迷们还有一个机会为我们的 2026 年节日活动捐赠礼物——英超联赛在斯坦福桥对阵阿斯顿维拉的比赛。切尔西足球俱乐部、切尔西女足和切尔西基金会连续第三年联手支持当地社区，并在这个节日做出积极的改变。除了将节日系列销售额的一部分捐赠给切尔西基金会外，我们还邀请支持者帮助当地社区的人们过上更加美好的圣诞节。我们欢迎为老年人、儿童或年轻人捐赠新的、未包装的礼物。建议的礼物包括： 毯子和保暖或防滑的拖鞋袜 手工套件、拼图和填字游戏 相册、笔记本、日记和日历 与切尔西支持者信托基金联合组织的礼物捐赠点将在不列颠尼亚门（如上图所示）提供，让支持者在访问斯坦福桥时有机会赠送礼物。捐赠点将于开球前两小时开放。捐赠的每一份礼物都将有助于为那些可能在圣诞节时感到孤独或孤立的人带来额外的快乐和联系。如果您无法携带礼物，我们还会为当地慈善机构和应对孤独和孤立问题的组织筹集资金。如果您想捐赠，请点击此处。感谢您帮助我们为社区带来改变，并展示了“正确的切尔”的含义。点击了解有关 That's Proper Chels 活动的更多信息",
       "images": [],
       "video_id": null
-    },
-    {
-      "title": "Levi Colwill x Timothee Chalamet ",
-      "title_zh": "利维·科尔威尔 x 蒂莫西·柴勒梅德",
-      "type": "Video",
-      "category": "Video",
-      "url": "https://www.chelseafc.com/en/video/levi-colwill-x-timothee-chalamet-or-dune-promo",
-      "thumbnail": "http://img.chelseafc.com/image/upload/v1797527935/video/2026/12/17/Dune_Thumbnail2.jpg",
-      "is_gallery": false,
-      "body_en": null,
-      "body_zh": null,
-      "images": [],
-      "video_id": "JOTNp4xk"
     }
   ]
 }
