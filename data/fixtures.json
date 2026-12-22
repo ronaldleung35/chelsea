@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T09:39:05",
+  "updated": "2026-12-22T17:12:39",
   "fixtures": [
     {
       "date": "Sun 27 Dec 2026",
@@ -123,7 +123,7 @@
     },
     {
       "date": "Sat 06 Feb 2027",
-      "time": "15:00",
+      "time": "17:30",
       "competition": "Premier League",
       "venue": "Old Trafford",
       "isHome": false,
@@ -138,7 +138,7 @@
     },
     {
       "date": "Wed 10 Feb 2027",
-      "time": "20:00",
+      "time": "19:30",
       "competition": "Premier League",
       "venue": "St. James' Park",
       "isHome": false,
@@ -167,8 +167,8 @@
       }
     },
     {
-      "date": "Sat 27 Feb 2027",
-      "time": "15:00",
+      "date": "Sun 28 Feb 2027",
+      "time": "14:00",
       "competition": "Premier League",
       "venue": "Villa Park",
       "isHome": false,
