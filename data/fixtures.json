@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-21T21:50:10",
+  "updated": "2026-12-22T02:55:06",
   "fixtures": [
-    {
-      "date": "Mon 21 Dec 2026",
-      "time": "20:00",
-      "competition": "Premier League",
-      "venue": "Stamford Bridge",
-      "isHome": true,
-      "home": {
-        "name": "Chelsea",
-        "crest": "https://img.chelseafc.com/image/upload/v1782984029/Site%20Chelsea%20Badges/Chelsea_club_badge_crest_logo_2026_design.png"
-      },
-      "away": {
-        "name": "Aston Villa",
-        "crest": "https://img.chelseafc.com/image/upload/v1718019788/editorial/opposition%20club%20badges/Aston_Villa_badge_2024.png"
-      }
-    },
     {
       "date": "Sun 27 Dec 2026",
       "time": "14:00",
