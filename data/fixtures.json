@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-30T17:16:54",
+  "updated": "2026-12-30T22:47:46",
   "fixtures": [
-    {
-      "date": "Wed 30 Dec 2026",
-      "time": "20:15",
-      "competition": "Premier League",
-      "venue": "Portman Road",
-      "isHome": false,
-      "home": {
-        "name": "Ipswich Town",
-        "crest": "https://clublogos.stadion.io/assets/ClubLogos/Football/English/667.png"
-      },
-      "away": {
-        "name": "Chelsea",
-        "crest": "https://img.chelseafc.com/image/upload/v1782984029/Site%20Chelsea%20Badges/Chelsea_club_badge_crest_logo_2026_design.png"
-      }
-    },
     {
       "date": "Sun 03 Jan 2027",
       "time": "14:00",
