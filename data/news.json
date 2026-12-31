@@ -1,9 +1,22 @@
 {
-  "updated": "2026-12-31T18:07:10",
+  "updated": "2026-12-31T23:27:59",
   "count": 50,
   "gallery_count": 2,
   "translated_count": 0,
   "news": [
+    {
+      "title": "Chelsea vs Newcastle United preview: TV channel, kick-off time and how to watch",
+      "title_zh": null,
+      "type": "Article",
+      "category": "Men's Team",
+      "url": "https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-preview-tv-channel-kick-off-time-and-how-to-watch",
+      "thumbnail": "http://img.chelseafc.com/image/upload/v1798705983/editorial/news/2026/12/31/GettyImages-2312306606.jpg",
+      "is_gallery": false,
+      "body_en": "Chelsea host Newcastle United in the Premier League on Sunday. Here are the details on kick-off, television coverage and how to follow the game wherever you are... TV channel UK: The match will be televised live in the UK on Sky Sports. Fans around the world can watch the game in full from midnight UK time on Sunday with a CFC+ subscription. Live stream: Supporters in the UK can stream the game on Sky Go. International coverage: Supporters overseas should check their local Premier League TV rights holders. Follow with Chelsea: Join us on the Chelsea Official App and website for live text coverage and audio commentary in our Chelsea vs Newcastle United Match Centre. Kick-off time: 2.00pm (UK time) Location: Stamford Bridge, London Team news and live updates: Visit our Chelsea vs Newcastle United Match Centre for the starting line-ups when they are announced, followed by live text updates, match statistics and photographs as the action unfolds. Live audio commentary: Listen on the Chelsea Official App and website from 1.50pm, ten minutes before kick-off. Full match and highlights: Catch up with the action after the game on the Chelsea Official App and website. Highlights will be available after the match on Sunday, and a full-match replay can be watched from midnight. Don't miss our first home fixture of 2027. Experience the action live with Club Chelsea VIP hospitality – explore available packages.",
+      "body_zh": null,
+      "images": [],
+      "video_id": null
+    },
     {
       "title": "January 2027 transfer window: Everything you need to know",
       "title_zh": null,
@@ -155,8 +168,7 @@
         "http://img.chelseafc.com/image/upload/v1798667245/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312314615.jpg",
         "http://img.chelseafc.com/image/upload/v1798714266/editorial/news/2026/12/31/GettyImages-2312321032.jpg",
         "http://img.chelseafc.com/image/upload/v1798679833/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312314280.jpg",
-        "http://img.chelseafc.com/image/upload/v1798673097/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312318214.jpg",
-        "http://img.chelseafc.com/image/upload/v1798673394/editorial/news/2026/12/30/alonso-ezenwata-ipswich.jpg"
+        "http://img.chelseafc.com/image/upload/v1798673097/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312318214.jpg"
       ],
       "video_id": null,
       "images_local": [
@@ -196,8 +208,7 @@
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798667245/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312314615.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798714266/editorial/news/2026/12/31/GettyImages-2312321032.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798679833/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312314280.jpg",
-        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798673097/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312318214.jpg",
-        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798673394/editorial/news/2026/12/30/alonso-ezenwata-ipswich.jpg"
+        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798673097/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312318214.jpg"
       ]
     },
     {
@@ -682,6 +693,7 @@
         "http://img.chelseafc.com/image/upload/v1798473002/DTW_4065_okzhyv.jpg",
         "http://img.chelseafc.com/image/upload/v1798473001/DTW_4390_wp9ekh.jpg",
         "http://img.chelseafc.com/image/upload/v1786965004/editorial/news/2026/08/17/Remove_Bottom-Left_Screen_Sliver_Twitter_Post_2.png",
+        "http://img.chelseafc.com/image/upload/v1798705983/editorial/news/2026/12/31/GettyImages-2312306606.jpg",
         "http://img.chelseafc.com/image/upload/v1797347934/editorial/news/2026/12/15/GettyImages-2286480967.jpg",
         "http://img.chelseafc.com/image/upload/v1798726211/editorial/news/2026/12/31/GettyImages-2312319339.jpg",
         "http://img.chelseafc.com/image/upload/v1796497908/editorial/match-reports/2026-27/Liverpool%20home/31.GettyImages-2308389943.jpg",
@@ -690,8 +702,7 @@
         "http://img.chelseafc.com/image/upload/v1798714266/editorial/news/2026/12/31/GettyImages-2312321032.jpg",
         "http://img.chelseafc.com/image/upload/v1798706172/editorial/news/2026/12/31/GettyImages-2312314267.jpg",
         "http://img.chelseafc.com/image/upload/v1798706282/editorial/news/2026/12/31/GettyImages-2312319319.jpg",
-        "http://img.chelseafc.com/image/upload/v1798679833/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312314280.jpg",
-        "http://img.chelseafc.com/image/upload/v1798673097/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312318214.jpg"
+        "http://img.chelseafc.com/image/upload/v1798679833/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312314280.jpg"
       ],
       "video_id": null,
       "images_local": [
@@ -711,6 +722,7 @@
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798473002/DTW_4065_okzhyv.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798473001/DTW_4390_wp9ekh.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1786965004/editorial/news/2026/08/17/Remove_Bottom-Left_Screen_Sliver_Twitter_Post_2.png",
+        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798705983/editorial/news/2026/12/31/GettyImages-2312306606.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797347934/editorial/news/2026/12/15/GettyImages-2286480967.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798726211/editorial/news/2026/12/31/GettyImages-2312319339.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1796497908/editorial/match-reports/2026-27/Liverpool%20home/31.GettyImages-2308389943.jpg",
@@ -719,8 +731,7 @@
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798714266/editorial/news/2026/12/31/GettyImages-2312321032.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798706172/editorial/news/2026/12/31/GettyImages-2312314267.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798706282/editorial/news/2026/12/31/GettyImages-2312319319.jpg",
-        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798679833/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312314280.jpg",
-        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798673097/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312318214.jpg"
+        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798679833/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312314280.jpg"
       ]
     },
     {
@@ -771,19 +782,6 @@
       "thumbnail": "http://img.chelseafc.com/image/upload/v1798394137/editorial/match-reports/2026-27/Coventry%20%28A%29/Emi_Martinez_celebrates_vs_Coventry.jpg",
       "is_gallery": false,
       "body_en": "Naturally, after his impressive hat-trick, Joao Pedro took the post-match headlines after our victory over Coventry City. Yet Emi Martinez&#x27;s role in our win was equally important. The Argentine was again stationed between the posts for the Blues and had little to do during the opening 45 minutes at the CBS Arena, during which Joao Pedro broke the deadlock with a well-taken finish from a Malo Gusto cross. At the start of the second period, though, Coventry came inches away from an equaliser. A free-kick was whipped into the Chelsea penalty area, rebounded off the unsuspecting Morgan Rogers and was destined for our net. That was until Martinez, who had earlier anticipated contact and had dived to the ground, reacted superbly. He reached back and clawed the ball back out of the goalmouth before getting to his feet to deny Ethan Pinnock's follow-up. It was a pivotal moment in the contest as minutes later we extended our lead when Joao Pedro finished off a move instigated by Cole Palmer. The Brazilian then completed his hat-trick as we went on to seal all three points. However, the importance of Martinez's save was not lost on Alonso after our win. ‘It was important, that moment, and it was important for the scoreline,' said the Blues manager. 'At the end of the game, he would have been happier with the clean sheet. He really feels that it is important for him. 'But I said to him, 'Dibu, you have made a great save' and it was exceptional.'",
-      "body_zh": null,
-      "images": [],
-      "video_id": null
-    },
-    {
-      "title": "Chelsea Women's Constant Contact December Goal of the Month revealed! ",
-      "title_zh": null,
-      "type": "Article",
-      "category": "Women's Team",
-      "url": "https://www.chelseafc.com/en/news/article/chelsea-womens-constant-contact-december-goal-of-the-month-revealed",
-      "thumbnail": "http://img.chelseafc.com/image/upload/v1798453347/editorial/news/2026/12/28/GettyImages-2309490554.jpg",
-      "is_gallery": false,
-      "body_en": "Alyssa Thompson&#x27;s superb solo strike against London City Lionesses in the Women&#x27;s Super League has been voted as our Constant Contact Goal of the Month for December! In a big game at the top of the the table against our capital rivals, Thompson burst down the right flank before driving inside and finishing with aplomb at the near post. There were just five minutes on the clock and the goal set us on our way to a big 5-1 victory at Stamford Bridge. Thompson's strike picked up 39 per cent of all votes cast on the Chelsea Official App, narrowly edging out Lola Brown's maiden Blues goal. That effort picked up 30 per cent of the vote, while Thompson (vs Leuven) and Aggie Beever-Jones (also against London City) were joint-third with nine per cent.",
       "body_zh": null,
       "images": [],
       "video_id": null
