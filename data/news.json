@@ -1,9 +1,22 @@
 {
-  "updated": "2027-01-02T00:37:52",
+  "updated": "2027-01-02T07:01:58",
   "count": 50,
   "gallery_count": 2,
   "translated_count": 0,
   "news": [
+    {
+      "title": "Caicedo on his growing influence at Chelsea in programme exclusive",
+      "title_zh": null,
+      "type": "Article",
+      "category": "Men's Team",
+      "url": "https://www.chelseafc.com/en/news/article/caicedo-on-his-growing-influence-at-chelsea-in-programme-exclusive",
+      "thumbnail": "http://img.chelseafc.com/image/upload/v1798725932/editorial/news/2026/12/31/cover_website_newcastle_3.jpg",
+      "is_gallery": false,
+      "body_en": "Moises Caicedo reflects on an eventful 2026 and looks to the year ahead in an exclusive interview with the matchday programme for this weekend&#x2019;s home game against Newcastle United. The Ecuadorian midfielder has emerged as a key figure in the team and the dressing room at Stamford Bridge in his three-and-a-half seasons as a Blue and discusses the responsibility that comes with seniority at a club like Chelsea. 'I feel a responsibility, but at the same time I don’t feel that as pressure, you know?' he says. 'To be honest, I just enjoy being on the pitch, and knowing that I’m helping my team-mates. I’m so grateful. This is a motivation for me, and I keep working hard because I know how important I am for the club.' The 25-year-old also talks about the significance of the midfield battle in the current Premier League era, and his role in the centre of the field. 'I think nowadays people look more to the midfielders,' he says. 'People who know about football will tell you everything happens through the middle, so that’s why midfielders now are so important. That’s why teams are buying midfielders for a big price, because they know how important midfielders are right now. 'I think now it’s more of a tough battle in the midfield because, if you win the middle, for sure you have more possibility to win the game.' Elsewhere in the programme, our Legacy feature takes Ruud Gullit as its focus, primarily the impact of his arrival at the Bridge in 1995 and what it signified for a club on the up. In Greatest Games, we go back to the Eighties and a Pat Nevin masterclass against a star-studded Magpies squad in the 1983/84 Second Division promotion race. We have all the latest from around the club, including columns from Xabi Alonso, Reece James, Sonia Bompastor and our Academy coaches. Then there’s all the info you need ahead of the big game, plus the stats and facts you might have missed. Don’t forget to pick up your copy from the programme sellers around the stadium, or order online from our publications partner, Reach Sport.",
+      "body_zh": null,
+      "images": [],
+      "video_id": null
+    },
     {
       "title": "Chelsea vs Newcastle: Key statistics and facts",
       "title_zh": null,
@@ -174,6 +187,7 @@
         "http://img.chelseafc.com/image/upload/v1798049616/editorial/news/2026/12/23/GettyImages-2311068704.jpg",
         "http://img.chelseafc.com/image/upload/v1798049789/editorial/news/2026/12/23/GettyImages-2274407004.jpg",
         "http://img.chelseafc.com/image/upload/v1786965004/editorial/news/2026/08/17/Remove_Bottom-Left_Screen_Sliver_Twitter_Post_2.png",
+        "http://img.chelseafc.com/image/upload/v1798725932/editorial/news/2026/12/31/cover_website_newcastle_3.jpg",
         "http://img.chelseafc.com/image/upload/v1798802183/editorial/news/2027/01/01/Chelsea_huddle_pre-match.jpg",
         "http://img.chelseafc.com/image/upload/v1798706284/editorial/news/2026/12/31/GettyImages-2312319282.jpg",
         "http://img.chelseafc.com/image/upload/v1798805944/editorial/news/2027/01/01/Moises_Caicedo_Ipswich_Goal.jpg",
@@ -182,8 +196,7 @@
         "http://img.chelseafc.com/image/upload/v1798566005/editorial/news/2026/12/29/GettyImages-1294306575.jpg",
         "http://img.chelseafc.com/image/upload/v1798705983/editorial/news/2026/12/31/GettyImages-2312306606.jpg",
         "http://img.chelseafc.com/image/upload/v1797347934/editorial/news/2026/12/15/GettyImages-2286480967.jpg",
-        "http://img.chelseafc.com/image/upload/v1798726211/editorial/news/2026/12/31/GettyImages-2312319339.jpg",
-        "http://img.chelseafc.com/image/upload/v1796497908/editorial/match-reports/2026-27/Liverpool%20home/31.GettyImages-2308389943.jpg"
+        "http://img.chelseafc.com/image/upload/v1798726211/editorial/news/2026/12/31/GettyImages-2312319339.jpg"
       ],
       "video_id": null,
       "images_local": [
@@ -216,6 +229,7 @@
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798049616/editorial/news/2026/12/23/GettyImages-2311068704.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798049789/editorial/news/2026/12/23/GettyImages-2274407004.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1786965004/editorial/news/2026/08/17/Remove_Bottom-Left_Screen_Sliver_Twitter_Post_2.png",
+        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798725932/editorial/news/2026/12/31/cover_website_newcastle_3.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798802183/editorial/news/2027/01/01/Chelsea_huddle_pre-match.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798706284/editorial/news/2026/12/31/GettyImages-2312319282.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798805944/editorial/news/2027/01/01/Moises_Caicedo_Ipswich_Goal.jpg",
@@ -224,8 +238,7 @@
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798566005/editorial/news/2026/12/29/GettyImages-1294306575.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798705983/editorial/news/2026/12/31/GettyImages-2312306606.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797347934/editorial/news/2026/12/15/GettyImages-2286480967.jpg",
-        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798726211/editorial/news/2026/12/31/GettyImages-2312319339.jpg",
-        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1796497908/editorial/match-reports/2026-27/Liverpool%20home/31.GettyImages-2308389943.jpg"
+        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798726211/editorial/news/2026/12/31/GettyImages-2312319339.jpg"
       ]
     },
     {
@@ -411,14 +424,14 @@
         "http://img.chelseafc.com/image/upload/v1798681142/video/2026/12/30/Hero_interview.jpg",
         "http://img.chelseafc.com/image/upload/v1798706284/editorial/news/2026/12/31/GettyImages-2312319282.jpg",
         "http://img.chelseafc.com/image/upload/v1786965004/editorial/news/2026/08/17/Remove_Bottom-Left_Screen_Sliver_Twitter_Post_2.png",
+        "http://img.chelseafc.com/image/upload/v1798725932/editorial/news/2026/12/31/cover_website_newcastle_3.jpg",
         "http://img.chelseafc.com/image/upload/v1798802183/editorial/news/2027/01/01/Chelsea_huddle_pre-match.jpg",
         "http://img.chelseafc.com/image/upload/v1798805944/editorial/news/2027/01/01/Moises_Caicedo_Ipswich_Goal.jpg",
         "http://img.chelseafc.com/image/upload/v1786545565/editorial/venue/Hospo/view_from_West_Club_with_fans.jpg",
         "http://img.chelseafc.com/image/upload/v1787237479/editorial/venue/Tours%20and%20Museum/Stamford_Bridge_tunnel_2026.jpg",
         "http://img.chelseafc.com/image/upload/v1798566005/editorial/news/2026/12/29/GettyImages-1294306575.jpg",
         "http://img.chelseafc.com/image/upload/v1798049974/editorial/news/2026/12/23/GettyImages-2299534468.jpg",
-        "http://img.chelseafc.com/image/upload/v1797347934/editorial/news/2026/12/15/GettyImages-2286480967.jpg",
-        "http://img.chelseafc.com/image/upload/v1798726211/editorial/news/2026/12/31/GettyImages-2312319339.jpg"
+        "http://img.chelseafc.com/image/upload/v1797347934/editorial/news/2026/12/15/GettyImages-2286480967.jpg"
       ],
       "video_id": null,
       "images_local": [
@@ -451,14 +464,14 @@
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798681142/video/2026/12/30/Hero_interview.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798706284/editorial/news/2026/12/31/GettyImages-2312319282.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1786965004/editorial/news/2026/08/17/Remove_Bottom-Left_Screen_Sliver_Twitter_Post_2.png",
+        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798725932/editorial/news/2026/12/31/cover_website_newcastle_3.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798802183/editorial/news/2027/01/01/Chelsea_huddle_pre-match.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798805944/editorial/news/2027/01/01/Moises_Caicedo_Ipswich_Goal.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1786545565/editorial/venue/Hospo/view_from_West_Club_with_fans.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1787237479/editorial/venue/Tours%20and%20Museum/Stamford_Bridge_tunnel_2026.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798566005/editorial/news/2026/12/29/GettyImages-1294306575.jpg",
         "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798049974/editorial/news/2026/12/23/GettyImages-2299534468.jpg",
-        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797347934/editorial/news/2026/12/15/GettyImages-2286480967.jpg",
-        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1798726211/editorial/news/2026/12/31/GettyImages-2312319339.jpg"
+        "http://img.chelseafc.com/image/upload/w_1200,q_auto,f_auto/v1797347934/editorial/news/2026/12/15/GettyImages-2286480967.jpg"
       ]
     },
     {
@@ -798,19 +811,6 @@
       "body_zh": null,
       "images": [],
       "video_id": null
-    },
-    {
-      "title": "Alonso press conference 🎙️",
-      "title_zh": null,
-      "type": "Video",
-      "category": "Video",
-      "url": "https://www.chelseafc.com/en/video/alonso-press-conference-pre-ipswich-a-pl-2026-27",
-      "thumbnail": "http://img.chelseafc.com/image/upload/v1798549104/video/2026/12/29/261229_PresserThumbnail1.jpg",
-      "is_gallery": false,
-      "body_en": null,
-      "body_zh": null,
-      "images": [],
-      "video_id": "4qKwRF0i"
     }
   ]
 }
